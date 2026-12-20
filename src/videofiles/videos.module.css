@@ -1,0 +1,43 @@
+.videoBlock{
+    width: 100%;
+    display: flex;
+}
+
+.left{
+    flex-basis: 60%;
+}
+
+.right{
+    flex-basis: 40%;
+}
+
+.playerBox{
+    width: 100%;
+    position: sticky;
+}
+
+.heading{
+    color:#24527a;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.leftvideo{
+    width: 750px;
+    height: 500px;
+    margin: 12px;
+    border-radius: 5px;
+}
+.image{
+    width: 350px;
+    height: 200px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+.btn{
+    padding: 10px 15px;
+    background-color: aqua;
+    color: #24527a;
+    position: sticky;
+}
+

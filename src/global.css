@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: #e0ebeb;
+    color: #24527a;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 20px;
+    border-bottom: 1px solid #24527a;
+}
+
+.layout{
+    display: flex;
+}
+
+.sidebar{
+    width: 15%;
+    height: 100vh;
+    background-color: #e0ebeb;
+    /* border-right: 1px solid #24527a; */
+    font-size: 18px;
+    position: sticky;
+    top: 0;
+}
+
+.sidebar ul li a{
+    text-decoration: none;
+    background-color: #a7bcb9;
+    display: block;
+    color: #24527a;
+    margin: 0 0 15px 0;
+    padding: 15px;
+}
+
+.content{
+    width: 100%;
+}
+
+.content form{
+    width: 60%;
+    padding: 15px;
+    margin:10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label{
+    display: block;
+    padding: 5px;
+    color: #24527a;
+}
+
+.form-group input,textarea{
+    padding: 8px;
+    border: 1px solid #a7bcb9;
+    border-radius: 2px;
+    width: 60%;
+}
+
+input,textarea::placeholder{
+    font-size: 12px;
+    font-family: sans-serif;
+}
+
+button{
+     padding: 10px 15px;
+    background-color:  #24527a;
+    color:  #e0ebeb;
+    border: 1px solid  #e0ebeb;
+    border-radius: 3px;
+    margin: 2px;
+}
+
+button:hover{
+    background-color: #e0ebeb;
+    color: #24527a;
+    border: 1px solid  #e0ebeb;
+
+}
